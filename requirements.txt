@@ -1,0 +1,9 @@
+fastapi         #creating fastapi
+uvicorn         #to run the fast api
+pymysql                 # If using MySQL instead
+sqlalchemy
+pydantic    #calling models
+passlib[bcrypt]         # Password hashing/encrypt
+python-multipart #upload files
+requests #for requesting from UI
+ python-jose 
